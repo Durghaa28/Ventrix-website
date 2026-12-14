@@ -1,0 +1,6 @@
+# Ventrix Technologies website
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://ventrixtechnologies.com/sitemap.xml

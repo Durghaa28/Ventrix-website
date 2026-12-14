@@ -1,0 +1,63 @@
+export const productsData = [
+  {
+    id: 'myservicehub',
+    name: 'MyServiceHub',
+    tagline: 'All-in-one business operations platform',
+    category: 'Business Operations',
+    badge: 'Flagship',
+    visual: 'hub',
+    verified: true,
+    description:
+      'MyServiceHub is an all-in-one business operations platform. It brings together real-time service tracking, AI-powered client communication, analytics and reporting, and multi-team collaboration in one place.',
+    features: [
+      'Real-time service tracking dashboard',
+      'AI-powered client communication',
+      'Advanced analytics and reporting',
+      'Multi-team collaboration tools',
+    ],
+    tags: ['Flagship', 'AI-Powered'],
+    url: '',
+  },
+  {
+    id: 'ventrixcarros',
+    name: 'VentrixCarros',
+    tagline: 'Ventrix product (details pending approval)',
+    category: 'Product',
+    badge: '',
+    visual: 'cars',
+    verified: false,
+    description:
+      'Product overview pending approval from Ventrix Technologies. Official description, features and screenshots will be added once confirmed.',
+    features: [],
+    tags: ['Coming Soon'],
+    url: '',
+  },
+  {
+    id: 'ventrixhire-ai',
+    name: 'VentrixHire AI',
+    tagline: 'AI product (details pending approval)',
+    category: 'Product',
+    badge: '',
+    visual: 'hire',
+    verified: false,
+    description:
+      'Product overview pending approval from Ventrix Technologies. Official description, features and screenshots will be added once confirmed.',
+    features: [],
+    tags: ['AI', 'Coming Soon'],
+    url: '',
+  },
+  {
+    id: 'ventrix-whatsapp-ai',
+    name: 'Ventrix WhatsApp AI',
+    tagline: 'AI messaging product (details pending approval)',
+    category: 'Product',
+    badge: '',
+    visual: 'whatsapp',
+    verified: false,
+    description:
+      'Product overview pending approval from Ventrix Technologies. Official description, features and screenshots will be added once confirmed.',
+    features: [],
+    tags: ['AI', 'WhatsApp', 'Coming Soon'],
+    url: '',
+  },
+];

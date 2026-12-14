@@ -1,0 +1,15 @@
+{
+  "name": "ventrix-browser-tests",
+  "private": true,
+  "type": "module",
+  "description": "Browser tests for the Ventrix prototype. Run with the site served on port 4173 (npm run preview).",
+  "scripts": {
+    "test:responsive": "node responsive.mjs",
+    "test:interact": "node interact.mjs",
+    "test:links": "node links.mjs"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "131.0.1",
+    "puppeteer-core": "23.11.1"
+  }
+}

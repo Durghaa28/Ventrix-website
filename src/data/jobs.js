@@ -1,0 +1,58 @@
+export const jobsData = [
+  {
+    id: 'job-fullstack',
+    title: 'Full Stack Developer',
+    department: 'Engineering',
+    type: 'Full-Time',
+    location: 'Hyderabad / Remote',
+    experience: '0-2 years',
+    qualification: 'B.Tech / B.E / MCA / BCA or equivalent',
+    skills: ['React', 'Node.js', 'REST APIs', 'Databases', 'Git'],
+    description:
+      'Build scalable web applications using React, Node.js and cloud-native technologies. You will help design and ship features used by real customers.',
+    status: 'Open',
+    postedOn: '2026-12-01',
+  },
+  {
+    id: 'job-uiux',
+    title: 'UI/UX Designer',
+    department: 'Design',
+    type: 'Full-Time',
+    location: 'Hyderabad / Remote',
+    experience: '1-3 years',
+    qualification: 'Degree or diploma in Design, HCI or equivalent portfolio',
+    skills: ['Figma', 'Prototyping', 'User Research', 'Design Systems'],
+    description:
+      'Craft great digital experiences from user research to pixel-perfect prototypes. Design products people enjoy using.',
+    status: 'Open',
+    postedOn: '2026-12-01',
+  },
+  {
+    id: 'job-flutter',
+    title: 'Flutter Developer',
+    department: 'Mobile',
+    type: 'Full-Time',
+    location: 'Remote',
+    experience: '1-3 years',
+    qualification: 'B.Tech / B.E / MCA / BCA or equivalent',
+    skills: ['Flutter', 'Dart', 'REST APIs', 'State Management'],
+    description:
+      'Build polished, high-performance cross-platform mobile apps for iOS and Android using Flutter.',
+    status: 'Open',
+    postedOn: '2026-12-02',
+  },
+  {
+    id: 'job-ai',
+    title: 'AI Engineer',
+    department: 'AI',
+    type: 'Full-Time',
+    location: 'Hyderabad / Remote',
+    experience: '1-3 years',
+    qualification: 'B.Tech / M.Tech / MCA or equivalent',
+    skills: ['Python', 'LLM APIs', 'Prompt Engineering', 'ML Basics'],
+    description:
+      'Design and deploy AI features for our products, from LLM-powered assistants to automation pipelines.',
+    status: 'Open',
+    postedOn: '2026-12-02',
+  },
+];
